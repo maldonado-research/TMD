@@ -1,0 +1,21 @@
+# From a starting composition to observed survival and reproduction
+
+This retrospective comparison follows the transmission study in 0.15.0. We know the published conclusions, and have seen the annual moth counts and the finch figure counts. This document fixes the reanalysis before computing its comparative scores. The data concern standing differences, recorded survival and reproductive performance. They supply no new mutation-arrival measurements. The sources have different sampling units and will be interpreted separately.
+
+## What can reverse the majority?
+
+For any two categories with positive starting counts and positive retention, the final odds equal the starting odds times relative retention. Report composition before and after, the relative retention needed to cross one half and the observed relative retention. Distinguish the fate of a randomly selected starting individual from the identity of a randomly selected survivor. A genotype, an allele copy and a visible trait define different outcomes.
+
+For the published medium ground finch drought cohort, verify the three diagnostic genotype counts separately by outcome. Report genotype and allele compositions, retaining the two alleles within each individual. Under uniform allocation of recorded survival labels over the sampled birds at fixed margins, enumerate the exact distribution of the number of small-associated allele copies among survivors. Use an inclusive two-sided tail by absolute distance from the null mean. Explicitly assess unknown sampling fractions and loss to follow-up before giving a population interpretation.
+
+## Can a difference in retention predict a different year?
+
+Use Cook et al. Table 2, six annual peppered moth release cohorts, 2002–2007. Their disappearance measure includes presumptive predation. The unit held out is the entire release year. The two release counts in that year are available as starting information. For each morph use its pooled fraction still present in the other five years. Predict the melanic share among moths still present by multiplying the two known release counts by their corresponding training retention fractions and normalizing. Compare with the melanic share at release. Primary measure is the mean across six years of the paired binary Brier gain for the morph of a randomly sampled moth still present. Positive gains favor the historically estimated retention adjustment. Also report all six differences, the pooled remaining-individual-weighted gain, log gain, and the five forward predictions using preceding years only. No test-year disappearance counts enter the forecasts.
+
+As a separate association check, condition on both morph totals and the total number absent each year. Count the total number of absent melanics. Convolve the six hypergeometric distributions, reporting inclusive lower, upper and two-sided absolute-distance tails. This within-year exchangeability benchmark cannot account for unreported day or branch clusters. Report how many recorded absences would have to be recoded as present to undo the direction of the pooled retention contrast. Distinguish a sensitivity bound from a source error estimate.
+
+## Direct reproductive outcomes when available
+
+For the Arabidopsis mutation-accumulation lines previously scored in 0.14.0, seek a verified match from Weng et al. to the field records of Roles et al. Use a verified line crosswalk, explicit planted or assayed denominators, and original survival and reproductive definitions. Restrict any new mutation-count analysis first to the source-designated 48 lines and report overlap. Where supported, compare mean fruit production per starting unit with the other lines' mean at the same site, using a leave-one-line-out linear forecast with private single-nucleotide count per accessible base as sole covariate. Average squared-error differences equally across lines, within site. Fit using training lines only. A full matched roster is a secondary check. Keep reproductive failures distinct from lost observations.
+
+Any further independent dataset, loss-of-observation check or alternative statistic will be identified as exploratory. Record inaccessible data or invalid joins and give results only for supported endpoints.
