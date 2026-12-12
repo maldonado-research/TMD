@@ -1,0 +1,13 @@
+source,line,generation,site,sire,year,field_row,position,pods_raw,pods_collected,pods
+GCdat.csv,9624,G1,GC,138,2016,602,23,1,6,6
+GCdat.csv,11359,G2,GC,162,2017,204,9,1,5,5
+KWdat.csv,10618,G2,KW,198,2017,103,32.8,2,3,3
+KWdat.csv,10818,G2,KW,68,2017,105,11.1,1,3,3
+KWdat.csv,10858,G2,KW,131,2017,105,27,1,7,7
+KWdat.csv,10878,G2,KW,104,2017,105,34.9,1,2,2
+KWdat.csv,11155,G1,KW,98,2017,112,42.9,4,5,5
+KWdat.csv,11164,G1,KW,154,2017,112,45.1,2,5,5
+KWdat.csv,11172,G1,KW,9,2017,112,48.8,1,2,2
+KWdat.csv,13119,G2,KW,198,2017,303,4.8,4,5,5
+KWdat.csv,14285,G2,KW,111,2017,408,14.8,2,4,4
+KWdat.csv,14286,G2,KW,111,2017,408,14.9,3,4,4
