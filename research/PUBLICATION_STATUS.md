@@ -1,6 +1,10 @@
 # TMD publication status
 
-The current report and methods version is **0.17.0**, published 12 December 2026 Pacific in concept family 23068055. Seed size improved predictions of the mix of 184 Swedish lines within regions of origin but worsened predictions of regional shares. Earlier flowering rates improved forecasts of pod shares among later siblings in 110 US partridge pea families. For 96 groups of offspring, planting counts beat the combined model fitted to offspring at the other sites. These retrospective results concern the fate of existing lineages. All 36 public files were verified. [Zenodo 0.17.0](https://doi.org/10.5281/zenodo.25135424) · [Release and verification](stage_release_0_17_0/README.md)
+The current report and methods version is **0.18.0**, published 12 December 2026 Pacific in concept family 23068055. None of three tree species repeated both Swedish seed-size results under equal country weighting. In beech, the regional conclusion changed when each garden received equal weight. Separate tests examine sibling weights in rockcress and incomplete field records in Iberian Arabidopsis. All 38 public files were verified. [Zenodo 0.18.0](https://doi.org/10.5281/zenodo.25135974) · [Release and verification](region_release_0_18_0/README.md)
+
+## Earlier report and methods 0.17.0 checkpoint
+
+Version **0.17.0** was published 12 December 2026 Pacific in concept family 23068055. Seed size improved predictions of the mix of 184 Swedish lines within regions of origin but worsened predictions of regional shares. Earlier flowering rates improved forecasts of pod shares among later siblings in 110 US partridge pea families. For 96 groups of offspring, planting counts beat the combined model fitted to offspring at the other sites. These retrospective results concern the fate of existing lineages. All 36 public files were verified. [Zenodo 0.17.0](https://doi.org/10.5281/zenodo.25135424) · [Release and verification](stage_release_0_17_0/README.md)
 
 ## Earlier report and methods 0.16.0 checkpoint
 
