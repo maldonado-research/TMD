@@ -2,7 +2,7 @@
 
 [Readable project overview](https://maldonado-research.github.io/projects/tmd/) · [All research projects](https://maldonado-research.github.io/)
 
-**Latest field study · 0.16.0**  [How selection changes the mix of individuals we observe](research/selection_stages/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25115096) · [Code, data and verification](research/selection_release_0_16_0/README.md)
+**Latest field study · 0.17.0**  [Can early measurements predict which lineages contribute more later?](research/stage_forecast/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25135424) · [Code, data and verification](research/stage_release_0_17_0/README.md)
 
 [Published research report 0.1.0](https://zenodo.org/records/23068056) — source corrections, secondary analysis and prospective timing diagnostic (30 September 2026).
 
@@ -21,7 +21,11 @@ The original peach leaf contains two alternate reads at the disputed marker. In 
 
 An earlier analysis finds the exact three-to-one threshold at which the M101 prediction switches. It also quantifies cellular mixtures in peach leaves and tests how adding 135 grapevines changes marker relationships. [Research report and source data](research/leaf_models/README.md)
 
-## Current report and methods supplement — 0.16.0
+## Current report and methods supplement — 0.17.0
+
+Seed size improved predictions of the mix of 184 Swedish lines within regions of origin but worsened predictions of regional shares. Earlier flowering rates improved forecasts of pod shares among later siblings in 110 US partridge pea families. For 96 groups of offspring, planting counts beat the combined model fitted to offspring at the other sites. These retrospective results concern the fate of existing lineages. [Zenodo 0.17.0](https://doi.org/10.5281/zenodo.25135424) · [Release and verification](research/stage_release_0_17_0/README.md)
+
+## Earlier report and methods supplement — 0.16.0
 
 In 20 Arabidopsis lines matched by published number, private substitution density raised mean squared error for fruit production by 11.7% in Michigan and 11.3% in Virginia against the other lines’ mean. In a separate Swedish study, laboratory seed size tracked spring representation more closely by rank than adult fecundity in 28 of 32 comparisons. The report includes exact missing-data bounds and four further field reanalyses. The results are exploratory. [Zenodo 0.16.0](https://doi.org/10.5281/zenodo.25115096) · [Release and verification](research/selection_release_0_16_0/README.md)
 
