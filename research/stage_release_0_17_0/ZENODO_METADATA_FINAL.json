@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Maldonado, Ricardo",
+          "given_name": "Ricardo",
+          "family_name": "Maldonado",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-3937-6527",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "resource_type": {
+      "id": "publication-report"
+    },
+    "publisher": "Zenodo",
+    "title": "Mutation by Natural Dominance — Can early measurements predict which lineages contribute more later?",
+    "version": "0.17.0",
+    "publication_date": "2026-12-12",
+    "subjects": [
+      {
+        "subject": "natural selection"
+      },
+      {
+        "subject": "life history"
+      },
+      {
+        "subject": "forecast evaluation"
+      },
+      {
+        "subject": "Arabidopsis thaliana"
+      },
+      {
+        "subject": "Chamaecrista fasciculata"
+      },
+      {
+        "subject": "population structure"
+      },
+      {
+        "subject": "reproducible research"
+      }
+    ],
+    "description": "<p>This retrospective study tests whether measurements made earlier in life help predict how much each plant lineage contributes to a later field sample or pod crop. The forecasts account for starting shares and exclude the test site's target outcomes from fitting. Positive log score gains mean better predictions of composition. The scores do not measure changes in total reproduction.</p>\n<p>For 184 Swedish Arabidopsis lines, adding laboratory seed size to a common-garden adult fecundity index improved mean log score by 0.111 nats across four sites. An exploratory decomposition showed better forecasts within regions of origin and worse forecasts of regional shares at all four sites. With spring counts from other sites already included, the seed increment fell to 0.020 nats and favored two of four sites. When both a site and a region were withheld, the combined trait model essentially tied equal shares.</p>\n<p>Among 110 US partridge pea families, including the previous fraction reaching flowering improved forecasts of later siblings' pod shares over adult output alone at all three sites, by 0.163 nats on average. In both primary studies the early measurement alone scored slightly better on average than the two measurements together. For 96 represented groups of open-pollinated offspring, planting counts beat the combined model fitted to offspring at the other sites. The study checks repeated positions, maternal references and matched family groups. Offspring sampling limits inference about inheritance.</p>\n<p>A separate exploratory comparison used 245 Arabidopsis lines shared between European gardens and a California experiment. Averaging four forecasts before scoring produced a small advantage for including fruit set. None of the four individual sources gave an average advantage. The result was sensitive to treatment weighting.</p>\n<p>The archive includes the report, analysis plans, code, data tables, attribution and replay checks. Sources include Brachi et al. (10.7554/eLife.107477.3), Shaw et al. (10.1093/evlett/qrag013), Exposito-Alonso et al. (10.1038/s41586-019-1520-9) and the Leventhal et al. preprint (10.1101/2025.09.25.677362). These results concern existing lineages. They cannot establish a mutation mechanism or a genetic dominance effect. AI assisted with research, code, checking and drafting. This report has not undergone independent peer review.</p>",
+    "additional_descriptions": [
+      {
+        "type": {
+          "id": "other"
+        },
+        "description": "Version 0.17.0 adds the stage forecast supplement and its SHA-256 checksum to 34 files inherited from version 0.16.0 (doi:10.5281/zenodo.25115096). The series DOI is 10.5281/zenodo.23068055. Original code is licensed under MIT and original documentation under CC BY 4.0. Source data retain their original terms. The science commit is https://github.com/maldonado-research/TMD/tree/0ed433feb498d629ca463ec3b39ceb4b0faa11cd."
+      }
+    ]
+  }
+}

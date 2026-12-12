@@ -1,6 +1,8 @@
 # TMD recovery-transport research follow-up
 
-**Current archive.** [How selection changes the mix of individuals we observe](selection_stages/README.md) is published as version 0.16.0. [Zenodo 0.16.0](https://doi.org/10.5281/zenodo.25115096) · [Release and verification](selection_release_0_16_0/README.md)
+**Current archive.** [Can early measurements predict which lineages contribute more later?](stage_forecast/README.md) is published as version 0.17.0. [Zenodo 0.17.0](https://doi.org/10.5281/zenodo.25135424) · [Release and verification](stage_release_0_17_0/README.md)
+
+[How selection changes the mix of individuals we observe](selection_stages/README.md) is published as version 0.16.0. [Zenodo 0.16.0](https://doi.org/10.5281/zenodo.25115096) · [Release and verification](selection_release_0_16_0/README.md)
 
 The transmission forecast report is published as version 0.15.0. [Zenodo 0.15.0](https://doi.org/10.5281/zenodo.24429958) · [Release and verification](fate_release_0_15_0/README.md)
 

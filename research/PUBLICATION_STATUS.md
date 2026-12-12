@@ -1,6 +1,10 @@
 # TMD publication status
 
-The current report and methods version is **0.16.0**, published 11 December 2026 Pacific in concept family 23068055. In 20 Arabidopsis lines matched by published number, private substitution density raised mean squared error for fruit production by 11.7% in Michigan and 11.3% in Virginia against the other lines’ mean. In a separate Swedish study, laboratory seed size tracked spring representation more closely by rank than adult fecundity in 28 of 32 comparisons. The report includes exact missing-data bounds and four further field reanalyses. The results are exploratory. All 34 public files were verified. [Zenodo 0.16.0](https://doi.org/10.5281/zenodo.25115096) · [Release and verification](selection_release_0_16_0/README.md)
+The current report and methods version is **0.17.0**, published 12 December 2026 Pacific in concept family 23068055. Seed size improved predictions of the mix of 184 Swedish lines within regions of origin but worsened predictions of regional shares. Earlier flowering rates improved forecasts of pod shares among later siblings in 110 US partridge pea families. For 96 groups of offspring, planting counts beat the combined model fitted to offspring at the other sites. These retrospective results concern the fate of existing lineages. All 36 public files were verified. [Zenodo 0.17.0](https://doi.org/10.5281/zenodo.25135424) · [Release and verification](stage_release_0_17_0/README.md)
+
+## Earlier report and methods 0.16.0 checkpoint
+
+Version **0.16.0** was published 11 December 2026 Pacific in concept family 23068055. In 20 Arabidopsis lines matched by published number, private substitution density raised mean squared error for fruit production by 11.7% in Michigan and 11.3% in Virginia against the other lines’ mean. In a separate Swedish study, laboratory seed size tracked spring representation more closely by rank than adult fecundity in 28 of 32 comparisons. The report includes exact missing-data bounds and four further field reanalyses. The results are exploratory. All 34 public files were verified. [Zenodo 0.16.0](https://doi.org/10.5281/zenodo.25115096) · [Release and verification](selection_release_0_16_0/README.md)
 
 ## Earlier report and methods 0.15.0 checkpoint
 
