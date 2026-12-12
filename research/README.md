@@ -1,6 +1,8 @@
 # TMD recovery-transport research follow-up
 
-**Current archive.** [Can early measurements predict which lineages contribute more later?](stage_forecast/README.md) is published as version 0.17.0. [Zenodo 0.17.0](https://doi.org/10.5281/zenodo.25135424) · [Release and verification](stage_release_0_17_0/README.md)
+**Current archive.** [Does seed weight predict which plant families emerge within a region?](region_forecasts/README.md) is published as version 0.18.0. [Zenodo 0.18.0](https://doi.org/10.5281/zenodo.25135974) · [Release and verification](region_release_0_18_0/README.md)
+
+[Can early measurements predict which lineages contribute more later?](stage_forecast/README.md) is published as version 0.17.0. [Zenodo 0.17.0](https://doi.org/10.5281/zenodo.25135424) · [Release and verification](stage_release_0_17_0/README.md)
 
 [How selection changes the mix of individuals we observe](selection_stages/README.md) is published as version 0.16.0. [Zenodo 0.16.0](https://doi.org/10.5281/zenodo.25115096) · [Release and verification](selection_release_0_16_0/README.md)
 

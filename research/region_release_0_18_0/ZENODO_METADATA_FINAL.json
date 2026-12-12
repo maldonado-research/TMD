@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Maldonado, Ricardo",
+          "given_name": "Ricardo",
+          "family_name": "Maldonado",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-3937-6527",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "resource_type": {
+      "id": "publication-report"
+    },
+    "publisher": "Zenodo",
+    "title": "Mutation by Natural Dominance — Does seed weight predict which plant families emerge within a region?",
+    "version": "0.18.0",
+    "publication_date": "2026-12-12",
+    "subjects": [
+      {
+        "subject": "natural selection"
+      },
+      {
+        "subject": "seed weight"
+      },
+      {
+        "subject": "seedling emergence"
+      },
+      {
+        "subject": "plant ecology"
+      },
+      {
+        "subject": "provenance trials"
+      },
+      {
+        "subject": "forecast evaluation"
+      },
+      {
+        "subject": "missing data"
+      },
+      {
+        "subject": "Arabidopsis thaliana"
+      }
+    ],
+    "description": "<p>This research report and methods supplement tests a pattern observed in Swedish Arabidopsis. Seed size improved predictions of the shares of lines within regions of origin but made regional shares less accurate. We asked whether seed weight showed the same two effects for emergence in silver birch, silver fir and European beech. The analysis plan specified the primary comparison before scoring. All gardens in one destination country were held out together. The same seed sources occurred in the training countries.</p>\n<p>None of the three species reproduced both signs under equal country weighting. Compared with equal shares, seed weight improved both average log scores in birch and beech and reduced both in fir. The birch result uses emergence rates for 55 families under hypothetical equal sowing. The other two species each contributed six seed lots across 17 gardens in eight countries. The beech regional forecast worsened in 16 gardens. A single Swedish garden with one recorded emergence reversed the country average. Giving each garden equal weight reversed the regional result again.</p>\n<p>Adding seed weight to records of performance elsewhere worsened average forecasts within regions for fir and beech. A calculation using the concavity of the log score along a geometric interpolation shows why smaller adjustments along the same path also failed for these predictions. Additional analyses examine sibling seed mass in rockcress and 48 Iberian Arabidopsis populations. In Iberia the within-region sign for rosettes changed when using rates per observed pot in place of recorded totals. The supplement reports bounds for incomplete outcomes, fixed forecasts and explicit limits on additional counts.</p>\n<p>These retrospective comparisons describe how existing plant sources are represented in later samples. They do not identify how mutations arise, establish genetic dominance or demonstrate a causal effect of seed weight. Data sources include Solé-Medina et al. (2020), Csilléry et al. (2026), Wadgymar et al. (2018), Manzano-Piedras et al. (2014) and Expósito-Alonso et al. (2018). The new ZIP includes the report, mathematical notes, source attribution, derived tables, code, figure and replay checks. AI assisted with literature review, analysis, code, verification and writing. This work has not undergone independent peer review.</p>",
+    "additional_descriptions": [
+      {
+        "type": {
+          "id": "other"
+        },
+        "description": "Version 0.18.0 adds the regional forecast supplement and its SHA-256 checksum to 36 files inherited from version 0.17.0 (doi:10.5281/zenodo.25135424). The series DOI is 10.5281/zenodo.23068055. Original code is licensed under MIT and original documentation under CC BY 4.0. Source data retain their original terms. The science commit is https://github.com/maldonado-research/TMD/tree/501367f66ff006eeffb15475827947039adf056a."
+      }
+    ]
+  }
+}

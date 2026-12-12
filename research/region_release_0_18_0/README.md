@@ -1,0 +1,7 @@
+# Mutation by Natural Dominance — Does seed weight predict which plant families emerge within a region?
+
+Published 12 December 2026 Pacific in the Mutation by Natural Dominance report and methods series as version 0.18.0. None of three tree species repeated both Swedish seed-size results under equal country weighting. In beech, the regional conclusion changed when each garden received equal weight. Separate tests examine sibling weights in rockcress and incomplete field records in Iberian Arabidopsis. [Zenodo 0.18.0](https://doi.org/10.5281/zenodo.25135974) · [Series](https://doi.org/10.5281/zenodo.23068055) · [Study](../region_forecasts/README.md)
+
+The 1,404,801-byte ZIP contains 59 source entries and a manifest identifying science commit `501367f66ff006eeffb15475827947039adf056a`. Its SHA-256 is `33fcb94751e48ef1441814b7aba08a09b17e790e07540942e98d9f096b675bbf`. All 36 inherited files matched version 0.17.0 byte for byte. The public ZIP and checksum matched the local build. [Source commit](https://github.com/maldonado-research/TMD/tree/501367f66ff006eeffb15475827947039adf056a) · [Standalone guide](ARCHIVE_GUIDE.md) · [ZIP](../../TMD_region_forecasts_0_18_0_2026-12-12.zip) · [Checksum](../../TMD_region_forecasts_0_18_0_2026-12-12_SHA256SUMS.txt) · [Verification receipt](PUBLICATION_RECEIPT.json) · [Submitted metadata](ZENODO_METADATA_FINAL.json)
+
+The receipt records all 38 public downloads. The submitted metadata matched the public record after accounting for the display labels Zenodo adds to controlled vocabulary identifiers.

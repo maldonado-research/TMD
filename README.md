@@ -2,7 +2,7 @@
 
 [Readable project overview](https://maldonado-research.github.io/projects/tmd/) · [All research projects](https://maldonado-research.github.io/)
 
-**Latest field study · 0.17.0**  [Can early measurements predict which lineages contribute more later?](research/stage_forecast/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25135424) · [Code, data and verification](research/stage_release_0_17_0/README.md)
+**Latest field study · 0.18.0**  [Does seed weight predict which plant families emerge within a region?](research/region_forecasts/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25135974) · [Code, data and verification](research/region_release_0_18_0/README.md)
 
 [Published research report 0.1.0](https://zenodo.org/records/23068056) — source corrections, secondary analysis and prospective timing diagnostic (30 September 2026).
 
@@ -21,7 +21,11 @@ The original peach leaf contains two alternate reads at the disputed marker. In 
 
 An earlier analysis finds the exact three-to-one threshold at which the M101 prediction switches. It also quantifies cellular mixtures in peach leaves and tests how adding 135 grapevines changes marker relationships. [Research report and source data](research/leaf_models/README.md)
 
-## Current report and methods supplement — 0.17.0
+## Current report and methods supplement — 0.18.0
+
+None of three tree species repeated both Swedish seed-size results under equal country weighting. In beech, the regional conclusion changed when each garden received equal weight. Separate tests examine sibling weights in rockcress and incomplete field records in Iberian Arabidopsis. [Zenodo 0.18.0](https://doi.org/10.5281/zenodo.25135974) · [Release and verification](research/region_release_0_18_0/README.md)
+
+## Earlier report and methods supplement — 0.17.0
 
 Seed size improved predictions of the mix of 184 Swedish lines within regions of origin but worsened predictions of regional shares. Earlier flowering rates improved forecasts of pod shares among later siblings in 110 US partridge pea families. For 96 groups of offspring, planting counts beat the combined model fitted to offspring at the other sites. These retrospective results concern the fate of existing lineages. [Zenodo 0.17.0](https://doi.org/10.5281/zenodo.25135424) · [Release and verification](research/stage_release_0_17_0/README.md)
 
