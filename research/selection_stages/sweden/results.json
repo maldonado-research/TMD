@@ -1,0 +1,508 @@
+{
+  "also_have_field_size": 181,
+  "complete": 184,
+  "excluded": [
+    6042,
+    6109,
+    6127,
+    6180,
+    6189,
+    6900,
+    6918,
+    6973,
+    8256,
+    8387,
+    8426,
+    9336,
+    9413,
+    9416
+  ],
+  "sites": {
+    "NA": {
+      "n": 171,
+      "complete_n": 164,
+      "paired_sizes": {
+        "lab": {
+          "score": 0.727344697,
+          "higher": 8
+        },
+        "field": {
+          "score": 0.72702466,
+          "higher": 8
+        }
+      },
+      "leaders_removed": 1,
+      "peak": 13,
+      "traits": {
+        "NA._2011": {
+          "common": 0.493438494,
+          "drop_leaders": 0.527141461,
+          "within_region": 0.48668174,
+          "available": 0.508205128,
+          "n_available": 195,
+          "full_bounds": [
+            0.499778487,
+            0.516288617
+          ]
+        },
+        "NA._2012": {
+          "common": 0.36548913,
+          "drop_leaders": 0.392049361,
+          "within_region": 0.35959307,
+          "available": 0.364803001,
+          "n_available": 198,
+          "full_bounds": [
+            0.364803001,
+            0.364803001
+          ]
+        },
+        "NM_2011": {
+          "common": 0.443266172,
+          "drop_leaders": 0.476441212,
+          "within_region": 0.42746951,
+          "available": 0.45488557,
+          "n_available": 189,
+          "full_bounds": [
+            0.433501684,
+            0.481378109
+          ]
+        },
+        "NM_2012": {
+          "common": 0.409829003,
+          "drop_leaders": 0.441844896,
+          "within_region": 0.42033097,
+          "available": 0.412088723,
+          "n_available": 198,
+          "full_bounds": [
+            0.412088723,
+            0.412088723
+          ]
+        },
+        "SR_2011": {
+          "common": 0.509113203,
+          "drop_leaders": 0.492002316,
+          "within_region": 0.51282658,
+          "available": 0.51162471,
+          "n_available": 196,
+          "full_bounds": [
+            0.500428259,
+            0.522047965
+          ]
+        },
+        "SR_2012": {
+          "common": 0.407940085,
+          "drop_leaders": 0.437683205,
+          "within_region": 0.45303948,
+          "available": 0.406688564,
+          "n_available": 197,
+          "full_bounds": [
+            0.404468663,
+            0.410936854
+          ]
+        },
+        "SU_2011": {
+          "common": 0.417053287,
+          "drop_leaders": 0.438045091,
+          "within_region": 0.41522194,
+          "available": 0.426456369,
+          "n_available": 197,
+          "full_bounds": [
+            0.420506232,
+            0.435716817
+          ]
+        },
+        "SU_2012": {
+          "common": 0.383682397,
+          "drop_leaders": 0.405945789,
+          "within_region": 0.40442538,
+          "available": 0.391591352,
+          "n_available": 198,
+          "full_bounds": [
+            0.391591352,
+            0.391591352
+          ]
+        },
+        "lab": {
+          "common": 0.724151644,
+          "drop_leaders": 0.705153259,
+          "within_region": 0.70249044,
+          "available": 0.720483193,
+          "n_available": 196,
+          "full_bounds": [
+            0.711235159,
+            0.722724319
+          ]
+        }
+      }
+    },
+    "NB": {
+      "n": 199,
+      "complete_n": 192,
+      "paired_sizes": {
+        "lab": {
+          "score": 0.572913638,
+          "higher": 8
+        },
+        "field": {
+          "score": 0.602515266,
+          "higher": 8
+        }
+      },
+      "leaders_removed": 1,
+      "peak": 10,
+      "traits": {
+        "NA._2011": {
+          "common": 0.513049139,
+          "drop_leaders": 0.519846274,
+          "within_region": 0.50998444,
+          "available": 0.527960314,
+          "n_available": 195,
+          "full_bounds": [
+            0.519960916,
+            0.535112431
+          ]
+        },
+        "NA._2012": {
+          "common": 0.430083786,
+          "drop_leaders": 0.427430493,
+          "within_region": 0.4393462,
+          "available": 0.427376783,
+          "n_available": 198,
+          "full_bounds": [
+            0.427376783,
+            0.427376783
+          ]
+        },
+        "NM_2011": {
+          "common": 0.523409194,
+          "drop_leaders": 0.504894013,
+          "within_region": 0.53932413,
+          "available": 0.534738924,
+          "n_available": 189,
+          "full_bounds": [
+            0.510189838,
+            0.55579666
+          ]
+        },
+        "NM_2012": {
+          "common": 0.442170516,
+          "drop_leaders": 0.419894313,
+          "within_region": 0.43093209,
+          "available": 0.449989848,
+          "n_available": 198,
+          "full_bounds": [
+            0.449989848,
+            0.449989848
+          ]
+        },
+        "SR_2011": {
+          "common": 0.534703351,
+          "drop_leaders": 0.520716988,
+          "within_region": 0.5297995,
+          "available": 0.53618284,
+          "n_available": 196,
+          "full_bounds": [
+            0.526991016,
+            0.543563778
+          ]
+        },
+        "SR_2012": {
+          "common": 0.511747056,
+          "drop_leaders": 0.495436258,
+          "within_region": 0.4825928,
+          "available": 0.502754891,
+          "n_available": 197,
+          "full_bounds": [
+            0.500215725,
+            0.50526623
+          ]
+        },
+        "SU_2011": {
+          "common": 0.531957654,
+          "drop_leaders": 0.556386237,
+          "within_region": 0.51705895,
+          "available": 0.539158811,
+          "n_available": 197,
+          "full_bounds": [
+            0.532574489,
+            0.544172885
+          ]
+        },
+        "SU_2012": {
+          "common": 0.482874774,
+          "drop_leaders": 0.482615745,
+          "within_region": 0.47130948,
+          "available": 0.484480483,
+          "n_available": 198,
+          "full_bounds": [
+            0.484480483,
+            0.484480483
+          ]
+        },
+        "lab": {
+          "common": 0.570878623,
+          "drop_leaders": 0.553488861,
+          "within_region": 0.60355756,
+          "available": 0.574331008,
+          "n_available": 196,
+          "full_bounds": [
+            0.564184559,
+            0.580757322
+          ]
+        }
+      }
+    },
+    "SR": {
+      "n": 208,
+      "complete_n": 197,
+      "paired_sizes": {
+        "lab": {
+          "score": 0.522884707,
+          "higher": 4
+        },
+        "field": {
+          "score": 0.579185013,
+          "higher": 8
+        }
+      },
+      "leaders_removed": 1,
+      "peak": 13,
+      "traits": {
+        "NA._2011": {
+          "common": 0.511628228,
+          "drop_leaders": 0.504662628,
+          "within_region": 0.51987449,
+          "available": 0.517726824,
+          "n_available": 195,
+          "full_bounds": [
+            0.509882479,
+            0.525033994
+          ]
+        },
+        "NA._2012": {
+          "common": 0.480316155,
+          "drop_leaders": 0.497238061,
+          "within_region": 0.4824558,
+          "available": 0.487786519,
+          "n_available": 198,
+          "full_bounds": [
+            0.487786519,
+            0.487786519
+          ]
+        },
+        "NM_2011": {
+          "common": 0.434906753,
+          "drop_leaders": 0.450433595,
+          "within_region": 0.46563269,
+          "available": 0.437656993,
+          "n_available": 189,
+          "full_bounds": [
+            0.41025641,
+            0.476447164
+          ]
+        },
+        "NM_2012": {
+          "common": 0.466605054,
+          "drop_leaders": 0.492575434,
+          "within_region": 0.45061828,
+          "available": 0.472222222,
+          "n_available": 198,
+          "full_bounds": [
+            0.472222222,
+            0.472222222
+          ]
+        },
+        "SR_2011": {
+          "common": 0.537726219,
+          "drop_leaders": 0.532311713,
+          "within_region": 0.52729491,
+          "available": 0.547212363,
+          "n_available": 196,
+          "full_bounds": [
+            0.541035354,
+            0.551986208
+          ]
+        },
+        "SR_2012": {
+          "common": 0.550692452,
+          "drop_leaders": 0.559010454,
+          "within_region": 0.49789932,
+          "available": 0.558595275,
+          "n_available": 197,
+          "full_bounds": [
+            0.555774087,
+            0.560824592
+          ]
+        },
+        "SU_2011": {
+          "common": 0.540098764,
+          "drop_leaders": 0.553961749,
+          "within_region": 0.5161588,
+          "available": 0.549241031,
+          "n_available": 197,
+          "full_bounds": [
+            0.545794483,
+            0.551719114
+          ]
+        },
+        "SU_2012": {
+          "common": 0.530580998,
+          "drop_leaders": 0.563673081,
+          "within_region": 0.50330584,
+          "available": 0.541860917,
+          "n_available": 198,
+          "full_bounds": [
+            0.541860917,
+            0.541860917
+          ]
+        },
+        "lab": {
+          "common": 0.518994151,
+          "drop_leaders": 0.502153124,
+          "within_region": 0.57521778,
+          "available": 0.518053375,
+          "n_available": 196,
+          "full_bounds": [
+            0.512820513,
+            0.522921523
+          ]
+        }
+      }
+    },
+    "ST": {
+      "n": 137,
+      "complete_n": 134,
+      "paired_sizes": {
+        "lab": {
+          "score": 0.684252067,
+          "higher": 8
+        },
+        "field": {
+          "score": 0.68597599,
+          "higher": 8
+        }
+      },
+      "leaders_removed": 1,
+      "peak": 12,
+      "traits": {
+        "NA._2011": {
+          "common": 0.488035367,
+          "drop_leaders": 0.527501568,
+          "within_region": 0.477069,
+          "available": 0.497417181,
+          "n_available": 195,
+          "full_bounds": [
+            0.489880557,
+            0.505032073
+          ]
+        },
+        "NA._2012": {
+          "common": 0.37414828,
+          "drop_leaders": 0.402669533,
+          "within_region": 0.37356754,
+          "available": 0.377036791,
+          "n_available": 198,
+          "full_bounds": [
+            0.377036791,
+            0.377036791
+          ]
+        },
+        "NM_2011": {
+          "common": 0.424440299,
+          "drop_leaders": 0.461927797,
+          "within_region": 0.43911966,
+          "available": 0.430827887,
+          "n_available": 189,
+          "full_bounds": [
+            0.410657672,
+            0.458250387
+          ]
+        },
+        "NM_2012": {
+          "common": 0.382422128,
+          "drop_leaders": 0.415434919,
+          "within_region": 0.37521503,
+          "available": 0.392003981,
+          "n_available": 198,
+          "full_bounds": [
+            0.392003981,
+            0.392003981
+          ]
+        },
+        "SR_2011": {
+          "common": 0.544776119,
+          "drop_leaders": 0.565125862,
+          "within_region": 0.53837434,
+          "available": 0.54981007,
+          "n_available": 196,
+          "full_bounds": [
+            0.544256433,
+            0.554357443
+          ]
+        },
+        "SR_2012": {
+          "common": 0.436972745,
+          "drop_leaders": 0.475230673,
+          "within_region": 0.41306413,
+          "available": 0.434751195,
+          "n_available": 197,
+          "full_bounds": [
+            0.432555482,
+            0.437605987
+          ]
+        },
+        "SU_2011": {
+          "common": 0.450478585,
+          "drop_leaders": 0.478724357,
+          "within_region": 0.43285796,
+          "available": 0.460539479,
+          "n_available": 197,
+          "full_bounds": [
+            0.458213522,
+            0.463264027
+          ]
+        },
+        "SU_2012": {
+          "common": 0.391872161,
+          "drop_leaders": 0.423004569,
+          "within_region": 0.36211485,
+          "available": 0.400556662,
+          "n_available": 198,
+          "full_bounds": [
+            0.400556662,
+            0.400556662
+          ]
+        },
+        "lab": {
+          "common": 0.683261681,
+          "drop_leaders": 0.655939264,
+          "within_region": 0.71415792,
+          "available": 0.685563114,
+          "n_available": 196,
+          "full_bounds": [
+            0.672012092,
+            0.690002212
+          ]
+        }
+      }
+    }
+  },
+  "SR_fill_min": {
+    "lab": 0.522921523,
+    "NA._2011": 0.525033994
+  },
+  "SR_fill_max": {
+    "lab": 0.512917638,
+    "NA._2011": 0.509882479
+  },
+  "seed_higher_counts_and_bounds": {
+    "common": 28,
+    "drop_leaders": 26,
+    "available": 28,
+    "within_region": 32,
+    "guaranteed_seed_higher": 27,
+    "guaranteed_fecundity_higher": 4,
+    "fill_min": 27,
+    "fill_max": 28
+  }
+}

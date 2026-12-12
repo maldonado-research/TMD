@@ -1,0 +1,273 @@
+{
+  "typical_retention": 0.7870411322424,
+  "melanic_retention": 0.7076023391813,
+  "relative_retention": 0.8990665292997,
+  "parity_ratio": 13.2222222222222,
+  "recode_to_remove_pooled_deficit": 28,
+  "association": {
+    "absent_melanics": 100,
+    "expected": 78.8589521876652,
+    "lower": 0.9978609201075,
+    "upper": 0.0031838639318,
+    "two_sided": 0.0046774157633
+  },
+  "held_out": {
+    "years": [
+      {
+        "year": 2002,
+        "present": 614,
+        "train_rt": 0.7900943396226,
+        "train_rm": 0.7136929460581,
+        "released_share": 0.1251548946716,
+        "forecast": 0.114437495943,
+        "present_share": 0.114006514658,
+        "reference_brier": 0.1011333156504,
+        "adjusted_brier": 0.1010092150184,
+        "gain": 0.0001241006321,
+        "log_gain": 0.0005817833698
+      },
+      {
+        "year": 2003,
+        "present": 585,
+        "train_rt": 0.7997889738855,
+        "train_rm": 0.7076923076923,
+        "released_share": 0.1008610086101,
+        "forecast": 0.0902954572096,
+        "present_share": 0.0991452991453,
+        "reference_brier": 0.0893184524617,
+        "adjusted_brier": 0.089393828505,
+        "gain": -7.53760433e-05,
+        "log_gain": -0.0004470482857
+      },
+      {
+        "year": 2004,
+        "present": 659,
+        "train_rt": 0.7785733227261,
+        "train_rm": 0.7128027681661,
+        "released_share": 0.06592039801,
+        "forecast": 0.0606896849423,
+        "present_share": 0.0546282245827,
+        "reference_brier": 0.0517714948424,
+        "adjusted_brier": 0.0516807229633,
+        "gain": 9.0771879e-05,
+        "log_gain": 0.0007628366752
+      },
+      {
+        "year": 2005,
+        "present": 637,
+        "train_rt": 0.7879755254057,
+        "train_rm": 0.7112676056338,
+        "released_share": 0.0706455542022,
+        "forecast": 0.0642099289629,
+        "present_share": 0.0627943485086,
+        "reference_brier": 0.0589128597349,
+        "adjusted_brier": 0.058853222172,
+        "gain": 5.96375628e-05,
+        "log_gain": 0.0004696775052
+      },
+      {
+        "year": 2006,
+        "present": 657,
+        "train_rt": 0.781750266809,
+        "train_rm": 0.6948051948052,
+        "released_share": 0.0420792079208,
+        "forecast": 0.0375750734051,
+        "present_share": 0.0426179604262,
+        "reference_brier": 0.0408019601296,
+        "adjusted_brier": 0.0408271005848,
+        "gain": -2.51404552e-05,
+        "log_gain": -0.0003338498901
+      },
+      {
+        "year": 2007,
+        "present": 649,
+        "train_rt": 0.7838926174497,
+        "train_rm": 0.7073170731707,
+        "released_share": 0.0172626387176,
+        "forecast": 0.0156026270311,
+        "present_share": 0.0154083204931,
+        "reference_brier": 0.0151743426487,
+        "adjusted_brier": 0.0151709419077,
+        "gain": 3.400741e-06,
+        "log_gain": 0.0001038786877
+      }
+    ],
+    "improved": 4,
+    "equal_year": {
+      "reference_brier": 0.0595187375779,
+      "adjusted_brier": 0.0594891718585,
+      "gain": 2.95657194e-05,
+      "log_gain": 0.0001895463437
+    },
+    "per_present_moth": {
+      "reference_brier": 0.0585759256606,
+      "adjusted_brier": 0.058545512506,
+      "gain": 3.04131545e-05,
+      "log_gain": 0.0001961756307
+    }
+  },
+  "forward": {
+    "years": [
+      {
+        "year": 2003,
+        "present": 585,
+        "train_rt": 0.7705382436261,
+        "train_rm": 0.6930693069307,
+        "released_share": 0.1008610086101,
+        "forecast": 0.0916499413884,
+        "present_share": 0.0991452991453,
+        "reference_brier": 0.0893184524617,
+        "adjusted_brier": 0.0893716891906,
+        "gain": -5.32367289e-05,
+        "log_gain": -0.0003131626987
+      },
+      {
+        "year": 2004,
+        "present": 659,
+        "train_rt": 0.7453027139875,
+        "train_rm": 0.6994535519126,
+        "released_share": 0.06592039801,
+        "forecast": 0.0621170403591,
+        "present_share": 0.0546282245827,
+        "reference_brier": 0.0517714948424,
+        "adjusted_brier": 0.0517000640234,
+        "gain": 7.1430819e-05,
+        "log_gain": 0.0005950985407
+      },
+      {
+        "year": 2005,
+        "present": 637,
+        "train_rt": 0.7742230347349,
+        "train_rm": 0.6949152542373,
+        "released_share": 0.0706455542022,
+        "forecast": 0.0638711646439,
+        "present_share": 0.0627943485086,
+        "reference_brier": 0.0589128597349,
+        "adjusted_brier": 0.058852377837,
+        "gain": 6.04818979e-05,
+        "log_gain": 0.0004767199785
+      },
+      {
+        "year": 2006,
+        "present": 657,
+        "train_rt": 0.7763470010166,
+        "train_rm": 0.6938775510204,
+        "released_share": 0.0420792079208,
+        "forecast": 0.0377781032614,
+        "present_share": 0.0426179604262,
+        "reference_brier": 0.0408019601296,
+        "adjusted_brier": 0.0408250940927,
+        "gain": -2.31339631e-05,
+        "log_gain": -0.0003061789729
+      },
+      {
+        "year": 2007,
+        "present": 649,
+        "train_rt": 0.7838926174497,
+        "train_rm": 0.7073170731707,
+        "released_share": 0.0172626387176,
+        "forecast": 0.0156026270311,
+        "present_share": 0.0154083204931,
+        "reference_brier": 0.0151743426487,
+        "adjusted_brier": 0.0151709419077,
+        "gain": 3.400741e-06,
+        "log_gain": 0.0001038786877
+      }
+    ],
+    "improved": 3,
+    "equal_year": {
+      "reference_brier": 0.0511958219634,
+      "adjusted_brier": 0.0511840334103,
+      "gain": 1.17885532e-05,
+      "log_gain": 0.0001112711071
+    },
+    "per_present_moth": {
+      "reference_brier": 0.0503769179876,
+      "adjusted_brier": 0.0503639074889,
+      "gain": 1.30104987e-05,
+      "log_gain": 0.0001188886316
+    }
+  },
+  "exploratory_recode": [
+    {
+      "recoded": 0,
+      "by_year": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_gain": 2.95657194e-05
+    },
+    {
+      "recoded": 1,
+      "by_year": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_gain": 2.3556689e-05
+    },
+    {
+      "recoded": 2,
+      "by_year": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_gain": 1.73853921e-05
+    },
+    {
+      "recoded": 3,
+      "by_year": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_gain": 1.10523049e-05
+    },
+    {
+      "recoded": 4,
+      "by_year": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_gain": 4.5579023e-06
+    },
+    {
+      "recoded": 5,
+      "by_year": [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_gain": -2.0973422e-06
+    }
+  ],
+  "omit_year": {
+    "2002": 9.6528821e-06,
+    "2003": 5.05858609e-05,
+    "2004": 2.07621093e-05,
+    "2005": 2.25738245e-05,
+    "2006": 3.51672611e-05,
+    "2007": 3.38328662e-05
+  }
+}

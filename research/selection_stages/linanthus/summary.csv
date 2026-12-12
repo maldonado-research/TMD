@@ -1,0 +1,4 @@
+year_weights,blue_plants_pct,blue_mothers_seed_pct,shift_pp,mean_blue_white_ratio,weight_pct_in_white_advantage_years,rounding_low_pp,rounding_high_pp
+equal,12.685714286,15.819131535,3.133417249,1.335137878,42.857142857,3.000907940,3.266139015
+output,11.764563470,10.997079697,-0.767483774,0.923785699,92.895809192,-0.866349758,-0.668638780
+printed_relative_output,11.764585714,10.997370243,-0.767215471,0.923843980,92.900000000,,

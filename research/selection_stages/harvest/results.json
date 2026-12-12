@@ -1,0 +1,46 @@
+{
+  "lines": [
+    34,
+    38,
+    40,
+    58,
+    69,
+    112
+  ],
+  "missing_harvests": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+  ],
+  "observed_case_gain": -0.0142662732196,
+  "zero_completion_gain": -0.0142194031508,
+  "minimum_total_fruits": {
+    "threshold": 89,
+    "gain_before": -1.15386754e-05,
+    "gain_at": 0.0001357512185,
+    "line_totals_added_at_threshold": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      89
+    ]
+  },
+  "minimum_cap_per_plant": {
+    "threshold": 55,
+    "gain_before": -0.000181320183,
+    "gain_at": 4.06008955e-05,
+    "line_totals_added_at_threshold": [
+      55,
+      110,
+      0,
+      0,
+      0,
+      55
+    ]
+  }
+}
