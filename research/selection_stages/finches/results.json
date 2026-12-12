@@ -1,0 +1,75 @@
+{
+  "starting_sample": {
+    "birds": 71,
+    "genotype_counts": {
+      "LL": 20,
+      "LS": 32,
+      "SS": 19
+    },
+    "genotype_shares": {
+      "LL": 0.28169014084507044,
+      "LS": 0.4507042253521127,
+      "SS": 0.2676056338028169
+    },
+    "S_copies": 70,
+    "L_copies": 72,
+    "S_share": 0.49295774647887325
+  },
+  "recorded_alive": {
+    "birds": 37,
+    "genotype_counts": {
+      "LL": 6,
+      "LS": 17,
+      "SS": 14
+    },
+    "genotype_shares": {
+      "LL": 0.16216216216216217,
+      "LS": 0.4594594594594595,
+      "SS": 0.3783783783783784
+    },
+    "S_copies": 45,
+    "L_copies": 29,
+    "S_share": 0.6081081081081081
+  },
+  "recorded_dead": {
+    "birds": 34,
+    "genotype_counts": {
+      "LL": 14,
+      "LS": 15,
+      "SS": 5
+    },
+    "genotype_shares": {
+      "LL": 0.4117647058823529,
+      "LS": 0.4411764705882353,
+      "SS": 0.14705882352941177
+    },
+    "S_copies": 25,
+    "L_copies": 43,
+    "S_share": 0.36764705882352944
+  },
+  "alive_fraction_by_genotype": {
+    "LL": 0.3,
+    "LS": 0.53125,
+    "SS": 0.7368421052631579
+  },
+  "copy_retention": {
+    "S": "9/14",
+    "L": "29/72",
+    "starting_S_to_L": "35/36",
+    "relative_retention_for_tie": "36/35",
+    "observed_relative_retention": "324/203",
+    "survivor_S_to_L": "45/29"
+  },
+  "bird_permutation": {
+    "S_copies_observed": 45,
+    "S_copies_null_mean": "2590/71",
+    "allocations": 209296471752557936110,
+    "absolute_centered_tail_allocations": 1400855651466772844,
+    "two_sided_p": 0.006693164197831979
+  },
+  "exploratory_sensitivity": {
+    "alive_to_dead_inclusion_ratio_for_starting_tie": "8/9",
+    "LL_dead_to_alive_for_survivor_tie": 8,
+    "LL_dead_to_alive_for_survivor_reversal": 9
+  }
+}

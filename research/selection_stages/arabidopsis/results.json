@@ -1,0 +1,303 @@
+{
+  "weng_lines": 107,
+  "field_ma_lines": 50,
+  "only_field": [
+    12,
+    87,
+    93,
+    95
+  ],
+  "only_weng": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    13,
+    16,
+    19,
+    23,
+    26,
+    27,
+    29,
+    33,
+    35,
+    36,
+    37,
+    39,
+    42,
+    44,
+    45,
+    46,
+    50,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    60,
+    61,
+    63,
+    64,
+    66,
+    67,
+    68,
+    72,
+    73,
+    76,
+    77,
+    78,
+    83,
+    84,
+    85,
+    86,
+    89,
+    94,
+    96,
+    98,
+    99,
+    100,
+    102,
+    105,
+    109,
+    110,
+    113,
+    115,
+    116,
+    118
+  ],
+  "all_ma_site_totals": {
+    "mi_observed": 6986,
+    "mi_fruits": 4311,
+    "va_observed": 7000,
+    "va_fruits": 280973
+  },
+  "cohorts": {
+    "primary": {
+      "weng_eligible": 48,
+      "matched": 20,
+      "lines": [
+        18,
+        24,
+        31,
+        32,
+        34,
+        38,
+        40,
+        41,
+        43,
+        48,
+        58,
+        59,
+        69,
+        79,
+        80,
+        88,
+        108,
+        112,
+        114,
+        119
+      ],
+      "planted_per_site": 2800,
+      "michigan_missing": 8,
+      "Michigan": {
+        "reference_mse": 0.122376305276,
+        "linear_mse": 0.136642578496,
+        "gain": -0.01426627322,
+        "improved": 10
+      },
+      "Virginia": {
+        "reference_mse": 118.819624625473,
+        "linear_mse": 132.250620364485,
+        "gain": -13.430995739012,
+        "improved": 8
+      },
+      "exploratory_michigan_fruits_per_missing_plant": {
+        "0": {
+          "reference_mse": 0.121615693369,
+          "linear_mse": 0.13583509652,
+          "gain": -0.014219403151,
+          "improved": 10
+        },
+        "7": {
+          "reference_mse": 0.122533778054,
+          "linear_mse": 0.138135461447,
+          "gain": -0.015601683393,
+          "improved": 11
+        },
+        "14": {
+          "reference_mse": 0.12588953587,
+          "linear_mse": 0.142916004928,
+          "gain": -0.017026469058,
+          "improved": 10
+        },
+        "100": {
+          "reference_mse": 0.366061394087,
+          "linear_mse": 0.404061335765,
+          "gain": -0.037999941678,
+          "improved": 9
+        }
+      }
+    },
+    "all_matched": {
+      "weng_eligible": 107,
+      "matched": 46,
+      "lines": [
+        3,
+        5,
+        14,
+        15,
+        17,
+        18,
+        20,
+        22,
+        24,
+        25,
+        28,
+        31,
+        32,
+        34,
+        38,
+        40,
+        41,
+        43,
+        47,
+        48,
+        49,
+        51,
+        58,
+        59,
+        62,
+        65,
+        69,
+        71,
+        74,
+        75,
+        79,
+        80,
+        81,
+        82,
+        88,
+        91,
+        92,
+        101,
+        103,
+        106,
+        108,
+        111,
+        112,
+        114,
+        117,
+        119
+      ],
+      "planted_per_site": 6440,
+      "michigan_missing": 13,
+      "Michigan": {
+        "reference_mse": 0.12596118796,
+        "linear_mse": 0.132706118793,
+        "gain": -0.006744930834,
+        "improved": 23
+      },
+      "Virginia": {
+        "reference_mse": 124.917306147644,
+        "linear_mse": 125.561432966091,
+        "gain": -0.644126818447,
+        "improved": 30
+      },
+      "exploratory_michigan_fruits_per_missing_plant": {
+        "0": {
+          "reference_mse": 0.125624313429,
+          "linear_mse": 0.132455154874,
+          "gain": -0.006830841445,
+          "improved": 23
+        },
+        "7": {
+          "reference_mse": 0.125390980096,
+          "linear_mse": 0.131211277351,
+          "gain": -0.005820297255,
+          "improved": 24
+        },
+        "14": {
+          "reference_mse": 0.126671227009,
+          "linear_mse": 0.131518925341,
+          "gain": -0.004847698332,
+          "improved": 24
+        },
+        "100": {
+          "reference_mse": 0.265926656589,
+          "linear_mse": 0.26192208091,
+          "gain": 0.004004575678,
+          "improved": 27
+        }
+      }
+    },
+    "exploratory_no_named_shared": {
+      "weng_eligible": 44,
+      "matched": 18,
+      "lines": [
+        18,
+        24,
+        31,
+        32,
+        34,
+        38,
+        40,
+        41,
+        48,
+        58,
+        59,
+        79,
+        80,
+        88,
+        108,
+        112,
+        114,
+        119
+      ],
+      "planted_per_site": 2520,
+      "michigan_missing": 7,
+      "Michigan": {
+        "reference_mse": 0.124456040058,
+        "linear_mse": 0.134920474376,
+        "gain": -0.010464434318,
+        "improved": 11
+      },
+      "Virginia": {
+        "reference_mse": 104.832447567262,
+        "linear_mse": 126.40805993906,
+        "gain": -21.575612371798,
+        "improved": 7
+      },
+      "exploratory_michigan_fruits_per_missing_plant": {
+        "0": {
+          "reference_mse": 0.123646811666,
+          "linear_mse": 0.134176337165,
+          "gain": -0.010529525499,
+          "improved": 11
+        },
+        "7": {
+          "reference_mse": 0.125768660405,
+          "linear_mse": 0.136582314981,
+          "gain": -0.010813654576,
+          "improved": 11
+        },
+        "14": {
+          "reference_mse": 0.130468363816,
+          "linear_mse": 0.141660669944,
+          "gain": -0.011192306128,
+          "improved": 11
+        },
+        "100": {
+          "reference_mse": 0.398592083892,
+          "linear_mse": 0.422150586118,
+          "gain": -0.023558502225,
+          "improved": 10
+        }
+      }
+    }
+  }
+}
