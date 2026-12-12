@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Maldonado, Ricardo",
+          "given_name": "Ricardo",
+          "family_name": "Maldonado",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-3937-6527",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "resource_type": {
+      "id": "publication-report"
+    },
+    "publisher": "Zenodo",
+    "title": "Mutation by Natural Dominance — How selection changes the mix of individuals we observe",
+    "version": "0.16.0",
+    "publication_date": "2026-12-11",
+    "subjects": [
+      {
+        "subject": "natural selection"
+      },
+      {
+        "subject": "Arabidopsis thaliana"
+      },
+      {
+        "subject": "reproductive success"
+      },
+      {
+        "subject": "survival"
+      },
+      {
+        "subject": "prediction"
+      },
+      {
+        "subject": "sensitivity analysis"
+      }
+    ],
+    "description": "<p>How much can we learn about an evolutionary outcome from an earlier measurement? This retrospective report compares fruit production, spring representation and recorded survival using published observations. It adds two quantitative sensitivity analyses for missing outcomes and missing trait ranks.</p>\n<p>In 20 Arabidopsis line matches, a linear forecast based on private single-nucleotide substitution density increased held-out mean squared error for fruit production by 11.7% in Michigan and 11.3% in Virginia against the other lines’ mean. The analysis assumes consistency of the published line numbers. With the roster fixed, no allocation of up to 54 fruits per missing Michigan plant reverses that result. A particular allocation at 55 does. Omitting one line changes the Michigan conclusion.</p>\n<p>In an independent Swedish Arabidopsis dataset, spring representation aligned more strongly by rank with laboratory seed size than with adult fecundity in 28 of 32 dependent comparisons across four sites and eight common-garden estimates. On the full roster of 198 accessions the count can be 27 or 28 under arbitrary completions of missing trait ranks. This is a descriptive comparison informed by the original authors’ findings.</p>\n<p>A six-year peppered moth study gave a small improvement over the starting composition when retention was estimated from other years. Analyses of finches, wildflowers and Arctic foxes illustrate how genotype, year weighting and the life stage under study change interpretation. These reanalyses do not establish a new mechanism of mutation or validate the general hypothesis.</p>\n<p>The supplement includes the design, attributed source tables, code, figures, a manifest and offline numerical checks. Principal sources are Weng et al. (10.1534/genetics.118.301721), Roles et al. (10.1111/evo.12913), Brachi et al. (10.7554/eLife.107477.3), Cook et al. (10.1098/rsbl.2011.1136), Lamichhaney et al. (10.1126/science.aad8786), Turelli et al. (10.1111/j.0014-3820.2001.tb00651.x) and Hasselgren et al. (10.1038/s41467-024-52741-4). AI assisted with literature retrieval, analysis, drafting, software and verification. This report has not undergone independent peer review.</p>",
+    "additional_descriptions": [
+      {
+        "type": {
+          "id": "other"
+        },
+        "description": "Version 0.16.0 adds the ZIP supplement on selection across life stages and its SHA-256 checksum to 32 files inherited from version 0.15.0 (doi:10.5281/zenodo.24429958). The series DOI is 10.5281/zenodo.23068055. Original code is licensed under MIT and original documentation under CC BY 4.0. Source data retain their original terms. The science commit is https://github.com/maldonado-research/TMD/tree/a9791f868f4717bf0145d51d7c87813a616c49d6."
+      }
+    ]
+  }
+}

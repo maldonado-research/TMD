@@ -1,6 +1,10 @@
 # TMD publication status
 
-The current report and methods version is **0.15.0**, published 21 November 2026 Pacific in concept family 23068055. Mouse pedigrees reveal when a parental tissue measurement improves a transmission forecast and how much of that gain can come from correcting the family average. In a wild oak, one allele formed a majority of embryo copies while its maternal transmission rate could lie on either side of one half. All 32 public files were verified. [Zenodo 0.15.0](https://doi.org/10.5281/zenodo.24429958) · [Release and verification](fate_release_0_15_0/README.md)
+The current report and methods version is **0.16.0**, published 11 December 2026 Pacific in concept family 23068055. In 20 Arabidopsis lines matched by published number, private substitution density raised mean squared error for fruit production by 11.7% in Michigan and 11.3% in Virginia against the other lines’ mean. In a separate Swedish study, laboratory seed size tracked spring representation more closely by rank than adult fecundity in 28 of 32 comparisons. The report includes exact missing-data bounds and four further field reanalyses. The results are exploratory. All 34 public files were verified. [Zenodo 0.16.0](https://doi.org/10.5281/zenodo.25115096) · [Release and verification](selection_release_0_16_0/README.md)
+
+## Earlier report and methods 0.15.0 checkpoint
+
+Version **0.15.0** was published 21 November 2026 Pacific in concept family 23068055. Mouse pedigrees reveal when a parental tissue measurement improves a transmission forecast and how much of that gain can come from correcting the family average. In a wild oak, one allele formed a majority of embryo copies while its maternal transmission rate could lie on either side of one half. All 32 public files were verified. [Zenodo 0.15.0](https://doi.org/10.5281/zenodo.24429958) · [Release and verification](fate_release_0_15_0/README.md)
 
 ## Earlier report and methods 0.14.0 checkpoint
 
