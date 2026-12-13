@@ -1,6 +1,10 @@
 # TMD publication status
 
-The current report and methods version is **0.18.0**, published 12 December 2026 Pacific in concept family 23068055. None of three tree species repeated both Swedish seed-size results under equal country weighting. In beech, the regional conclusion changed when each garden received equal weight. Separate tests examine sibling weights in rockcress and incomplete field records in Iberian Arabidopsis. All 38 public files were verified. [Zenodo 0.18.0](https://doi.org/10.5281/zenodo.25135974) · [Release and verification](region_release_0_18_0/README.md)
+The current report and methods version is **0.19.0**, published 13 December 2026 Pacific in concept family 23068055. For cork oak and scarlet monkeyflower, records from the same harvest predicted seedling shares better than an earlier harvest from the same populations. Adjusting the older forecast in proportion to the change in seed mass made it worse. In rockcress, uncertain first appearances could reverse the ranking of forecasts. All 40 public files were verified. [Zenodo 0.19.0](https://doi.org/10.5281/zenodo.25163958) · [Release and verification](harvest_release_0_19_0/README.md)
+
+## Earlier report and methods 0.18.0 checkpoint
+
+Version **0.18.0** was published 12 December 2026 Pacific in concept family 23068055. None of three tree species repeated both Swedish seed-size results under equal country weighting. In beech, the regional conclusion changed when each garden received equal weight. Separate tests examine sibling weights in rockcress and incomplete field records in Iberian Arabidopsis. All 38 public files were verified. [Zenodo 0.18.0](https://doi.org/10.5281/zenodo.25135974) · [Release and verification](region_release_0_18_0/README.md)
 
 ## Earlier report and methods 0.17.0 checkpoint
 

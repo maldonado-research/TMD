@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Maldonado, Ricardo",
+          "given_name": "Ricardo",
+          "family_name": "Maldonado",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-3937-6527",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "resource_type": {
+      "id": "publication-report"
+    },
+    "publisher": "Zenodo",
+    "title": "Mutation by Natural Dominance — Does seedling emergence follow the population or the harvest?",
+    "version": "0.19.0",
+    "publication_date": "2026-12-13",
+    "subjects": [
+      {
+        "subject": "seedling emergence"
+      },
+      {
+        "subject": "germination"
+      },
+      {
+        "subject": "forecast evaluation"
+      },
+      {
+        "subject": "seed mass"
+      },
+      {
+        "subject": "plant ecology"
+      },
+      {
+        "subject": "maternal effects"
+      },
+      {
+        "subject": "cork oak"
+      },
+      {
+        "subject": "scarlet monkeyflower"
+      }
+    ],
+    "description": "<p>This report follows up on version 0.18.0 of Mutation by Natural Dominance. It asks how well the performance of a population in one harvest predicts its share of germinations or emergences in another. The main tests use eight cork oak origins sampled in 2021 and 2022 and six scarlet monkeyflower populations sampled in 2010 and 2017. We compared normalized rates assuming equal effort. Each fixed forecast averaged those rates from the reference settings with equal shares.</p>\n<p>For the later collections, a record from the same harvest predicted the observed mix better than the earlier collection in three held-out temperature settings for oak and two disjoint sets of greenhouse trays for monkeyflower. The mean log score gains were 0.04866 and 0.01101 nats respectively. Adjusting the earlier forecast in direct proportion to the change in mean seed mass made both forecasts worse. In an exploratory check, the fixed same-harvest forecast still did better in each setting when we allowed the earlier harvest its best possible mixture of recorded rates and equal shares.</p>\n<p>Storage, handling, maternal conditions and observation schedules can vary with harvest. All 350 monkeyflower families with recorded mass had at least one emergence. The report examines measurement selection, alternative tray splits and the effect of missing masses. The comparisons share observations and do not constitute independent replications. Separate analyses cover two silver birch origins and rockcress families. In rockcress, 289 of 484 informative groups had multiple possible first family labels. Ties and missing dates allowed the ranking of forecasts for first appearances to reverse.</p>\n<p>This retrospective analysis of existing plant sources cannot establish how mutations arise or identify the causes of differences among harvests. It draws on OptGERM by Benito Garzón et al. (2026), Vtipil and Sheth (2020), Solé-Medina et al. (2020) and Wadgymar et al. (2018). The supplement includes the analysis plan, methods, source notes, derived tables, figure, code and reproducibility checks. AI assisted with literature review, analysis, code, verification and drafting. This work has not undergone independent peer review.</p>",
+    "additional_descriptions": [
+      {
+        "type": {
+          "id": "other"
+        },
+        "description": "Version 0.19.0 adds a report and methods supplement and its SHA-256 checksum to 38 files inherited from version 0.18.0 (doi:10.5281/zenodo.25135974). The series DOI is 10.5281/zenodo.23068055. Original code is licensed under MIT and original documentation under CC BY 4.0. Source data retain their original terms. The science commit is https://github.com/maldonado-research/TMD/tree/1c41936e925bc8ec71dfdbfbfa7039d1501004a0."
+      }
+    ]
+  }
+}
