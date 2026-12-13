@@ -1,0 +1,6 @@
+panel,scenario,target,setting,batch
+birch,omit_block_1,2017,Spain,2016
+rockcress,main,2017,G,G_r
+rockcress,parent,2017,G,G_r
+rockcress,main_retained,2017,G,G_r
+rockcress,parent_retained,2017,G,G_r
