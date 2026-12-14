@@ -1,6 +1,10 @@
 # TMD publication status
 
-The current report and methods version is **0.19.0**, published 13 December 2026 Pacific in concept family 23068055. For cork oak and scarlet monkeyflower, records from the same harvest predicted seedling shares better than an earlier harvest from the same populations. Adjusting the older forecast in proportion to the change in seed mass made it worse. In rockcress, uncertain first appearances could reverse the ranking of forecasts. All 40 public files were verified. [Zenodo 0.19.0](https://doi.org/10.5281/zenodo.25163958) · [Release and verification](harvest_release_0_19_0/README.md)
+The current report and methods version is **0.20.0**, published 14 December 2026 Pacific in concept family 23068055. In Polish beech, one local record predicted another more accurately than one random outside record in 11 of 12 comparisons. Two outside records averaged together beat one local record in all 12. The report shows how the comparison changes when both forecasts use the same number of records and examines seven harvests of a coastal dune plant. All 42 public files were verified. [Zenodo 0.20.0](https://doi.org/10.5281/zenodo.25215980) · [Release and verification](year_release_0_20_0/README.md)
+
+## Earlier report and methods 0.19.0 checkpoint
+
+Version **0.19.0** was published 13 December 2026 Pacific in concept family 23068055. For cork oak and scarlet monkeyflower, records from the same harvest predicted seedling shares better than an earlier harvest from the same populations. Adjusting the older forecast in proportion to the change in seed mass made it worse. In rockcress, uncertain first appearances could reverse the ranking of forecasts. All 40 public files were verified. [Zenodo 0.19.0](https://doi.org/10.5281/zenodo.25163958) · [Release and verification](harvest_release_0_19_0/README.md)
 
 ## Earlier report and methods 0.18.0 checkpoint
 
