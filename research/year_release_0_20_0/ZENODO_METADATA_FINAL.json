@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Maldonado, Ricardo",
+          "given_name": "Ricardo",
+          "family_name": "Maldonado",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-3937-6527",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "resource_type": {
+      "id": "publication-report"
+    },
+    "publisher": "Zenodo",
+    "title": "Mutation by Natural Dominance — When does a local seed record improve a forecast?",
+    "version": "0.20.0",
+    "publication_date": "2026-12-14",
+    "subjects": [
+      {
+        "subject": "forecast evaluation"
+      },
+      {
+        "subject": "seed quality"
+      },
+      {
+        "subject": "germination"
+      },
+      {
+        "subject": "plant ecology"
+      },
+      {
+        "subject": "European beech"
+      },
+      {
+        "subject": "sampling variability"
+      },
+      {
+        "subject": "seed mass"
+      },
+      {
+        "subject": "Iberodes littoralis"
+      }
+    ],
+    "description": "<p>This report follows version 0.19.0 by asking how well a source's earlier harvests and fresh local records predict later assessments. Five plant archives provide repeated observations. In European beech in Poland, a fixed forecast giving equal weight to historical rates and equal shares beat equal shares alone in one of 18 comparisons by harvest year and assessment method. Adjusting the forecast in proportion to changes in seed mass worsened all 18 predictions. The mass adjustment helped in two smaller Croatian beech comparisons.</p>\n<p>The absolute-rate test compared distinct fresh records in 513 Polish district, year and method groups. One local observation had lower mean squared error than one random observation from another district in 11 of 12 comparisons. Averaging two outside observations beat a single local observation on average in all 12, but in just 237 of the 513 underlying groups. With two inputs on each side, including a local record helped in 11 comparisons. The mathematical notes derive how the result depends on the number and precision of the observations.</p>\n<p>In an exploratory analysis of Iberodes, the better forecast switched in five of 14 harvest and substrate combinations as observations were averaged over more trays. A rule estimated on separate trays beat the better of two fixed choices at two and three trays per measurement. Its gains over always using two outside populations came from only two harvests on sand. Averaging two local inputs gave lower mean squared error at each size. These comparisons reuse observations and do not establish a general predictive rule.</p>\n<p>Sources include Fuchs et al. (2026), Gavranović Markić et al. (2024), Orkić et al. (2025), Gardner and Pérez (2025) and Sánchez Vilas et al. (2026). The report distinguishes retrospective comparisons from later exploratory calculations. Differences in storage, years and assessment methods limit biological interpretation. Existing plant records cannot establish how mutations arise. The archive includes source attribution, derived tables, code, a figure and reproducibility checks. AI assisted with review, extraction, calculations, code, checks and drafting. This report has not undergone independent peer review.</p>",
+    "additional_descriptions": [
+      {
+        "type": {
+          "id": "other"
+        },
+        "description": "Version 0.20.0 adds a report and methods supplement and its SHA-256 checksum to 40 files inherited from version 0.19.0 (doi:10.5281/zenodo.25163958). The series DOI is 10.5281/zenodo.23068055. Original code is licensed under MIT and original documentation under CC BY 4.0. Source data retain their original terms. The science commit is https://github.com/maldonado-research/TMD/tree/cb3a0a6f52ecb4e729156c1d774c73ead18909ee."
+      }
+    ]
+  }
+}

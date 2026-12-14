@@ -2,7 +2,7 @@
 
 [Readable project overview](https://maldonado-research.github.io/projects/tmd/) · [All research projects](https://maldonado-research.github.io/)
 
-**Latest field study · 0.19.0**  [Does seedling emergence follow the population or the harvest?](research/harvest_forecasts/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25163958) · [Code, data and verification](research/harvest_release_0_19_0/README.md)
+**Latest field study · 0.20.0**  [When does a local seed record improve a forecast?](research/year_forecasts/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25215980) · [Code, data and verification](research/year_release_0_20_0/README.md)
 
 [Published research report 0.1.0](https://zenodo.org/records/23068056) — source corrections, secondary analysis and prospective timing diagnostic (30 September 2026).
 
@@ -21,7 +21,11 @@ The original peach leaf contains two alternate reads at the disputed marker. In 
 
 An earlier analysis finds the exact three-to-one threshold at which the M101 prediction switches. It also quantifies cellular mixtures in peach leaves and tests how adding 135 grapevines changes marker relationships. [Research report and source data](research/leaf_models/README.md)
 
-## Current report and methods supplement — 0.19.0
+## Current report and methods supplement — 0.20.0
+
+In Polish beech, one local record predicted another more accurately than one random outside record in 11 of 12 comparisons. Two outside records averaged together beat one local record in all 12. The report shows how the comparison changes when both forecasts use the same number of records and examines seven harvests of a coastal dune plant. [Zenodo 0.20.0](https://doi.org/10.5281/zenodo.25215980) · [Release and verification](research/year_release_0_20_0/README.md)
+
+## Earlier report and methods supplement — 0.19.0
 
 For cork oak and scarlet monkeyflower, records from the same harvest predicted seedling shares better than an earlier harvest from the same populations. Adjusting the older forecast in proportion to the change in seed mass made it worse. In rockcress, uncertain first appearances could reverse the ranking of forecasts. [Zenodo 0.19.0](https://doi.org/10.5281/zenodo.25163958) · [Release and verification](research/harvest_release_0_19_0/README.md)
 

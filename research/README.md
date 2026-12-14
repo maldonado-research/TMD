@@ -1,6 +1,8 @@
 # TMD recovery-transport research follow-up
 
-**Current archive.** [Does seedling emergence follow the population or the harvest?](harvest_forecasts/README.md) is published as version 0.19.0. [Zenodo 0.19.0](https://doi.org/10.5281/zenodo.25163958) · [Release and verification](harvest_release_0_19_0/README.md)
+**Current archive.** [When does a local seed record improve a forecast?](year_forecasts/README.md) is published as version 0.20.0. [Zenodo 0.20.0](https://doi.org/10.5281/zenodo.25215980) · [Release and verification](year_release_0_20_0/README.md)
+
+[Does seedling emergence follow the population or the harvest?](harvest_forecasts/README.md) is published as version 0.19.0. [Zenodo 0.19.0](https://doi.org/10.5281/zenodo.25163958) · [Release and verification](harvest_release_0_19_0/README.md)
 
 [Does seed weight predict which plant families emerge within a region?](region_forecasts/README.md) is published as version 0.18.0. [Zenodo 0.18.0](https://doi.org/10.5281/zenodo.25135974) · [Release and verification](region_release_0_18_0/README.md)
 
