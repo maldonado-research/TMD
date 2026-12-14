@@ -1,0 +1,11 @@
+# A follow-up prediction about measurement precision
+
+After seeing the Polish pair results and the Iberodes share and transfer results, we specified this exploratory comparison **before calculating the Iberodes tray-distance scores**. The tests reuse a known dataset.
+
+In Polish beech a single fresh record from another district usually lost to a fresh local record, yet averaging two outside districts won in all 12 panels. Let E denote the mean squared distance of two distinct local records and D that of records from distinct sources. Both use equal source weighting. Under the randomization in the report, the mean of two outside records wins against one local record precisely when E exceeds three quarters of D.
+
+In the balanced Iberodes archive, use a record consisting of one population's emergence fraction on one tray in one harvest (two seeds). Within each year, examine each substrate separately and all trays together. Use all five populations, average uniformly over ordered distinct populations and always draw distinct trays across the target and all predictors. This prevents any pair from sharing the same tray. It still allows shared environmental effects. The all-zero harvest should tie.
+
+Make each measurement, target included, a mean across r trays drawn without replacement. Permit every r with 3r no larger than the available tray count. For the same source, the mean squared distance becomes E/r. For different sources it becomes D−E+E/r. The two-outside loss is three quarters of that last quantity. Thus for a positive local advantage D−E, the crossover is at r = E / [3(D−E)]. This predicts a switch from the outside pair to the local measurement whenever that threshold lies strictly between one and the largest feasible r. We expect at least one such switch in the substrate-specific series. Report both failures and successes and distinguish changes forced by the algebra from the empirical question of whether the threshold lies in range.
+
+This test compares one versus two equally precise inputs. The second forecast gets twice as many input observations. With two inputs on each side, replacing one outside measurement by a local one should retain exactly half the single-input local advantage at each precision. Count neither tray regroupings nor overlapping year summaries as independent replications.

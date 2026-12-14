@@ -1,0 +1,22 @@
+# Forecasting a new harvest from earlier years
+
+**Plan recorded 14 December 2026 before computing forecast scores.** Retrospective analysis of published data. We know published results, some raw values, table structure and coverage. No prospective registration is implied.
+
+1. Does a history of at least two harvests predict relative rates better than equal shares? Does adjusting for changes in seed mass improve that prediction?
+2. Can a fresh record from the target harvest predict the absolute rate in a **different** record from the same district? Can we learn its weight from earlier years? Does the value of mass depend on whether it belongs to the very record being predicted?
+
+## Sources
+
+Use Fuchs et al. (2026), 10.6084/m9.figshare.32346645.v1, following their repairs and exclusions. Use fresh (storage zero) records and separate Polish districts and assessment methods. KIEL measures germination, BARW and KROJ are other assessments of filled-seed viability. For each method and year use districts with at least two earlier fresh harvests under that method. For question 2 further require two or more current records. Require at least ten qualifying districts for each respective analysis, a threshold chosen after seeing coverage. Report smaller and later years in the coverage table. Give districts equal weight and years equal weight within each method. Use all eligible years in forward order, highlighting the last eligible year for each question.
+
+Other series for question 1 use complete sources. Use four Croatian beech stands (2016–2022, repeat excluding FSY3 for common final laboratory), 50 Croatian wheat cultivars (2014–2018), and three Harperocallis flava sites (2018–2020, average the four seasonal settings equally and repeat separately by setting). For Harperocallis also predict each final setting from the other three in the same year and compare with a forecast from the other three in earlier years. Use published percentages as given. If accessible, add the five Iberodes littoralis populations (Vilas et al. 2026), averaging over substrates equally, also testing the available mass data. Storage time and harvest year may be confounded. Tabulate each context separately.
+
+## Forecasts
+
+Within source and year average rates and masses over records equally. Let H be the equally weighted mean of earlier annual rates, L the latest earlier rate, B the mean of earlier annual mean masses, M the current mean mass. Use strictly earlier harvest years for all historical inputs and fitted weights. In Poland sources may have different past years.
+
+For question 1 normalize rates to unit sum, using uniform on zero reference total. Skip and identify zero-total targets. Compare normalized target rates with equal shares, a half-and-half blend of equal shares and normalized H, and the corresponding blend with L. Multiply the H blend by M/B componentwise and renormalize for the mass check. This requires contemporaneous mass. Score by log gains in nats and reductions in squared share error. Also fit the weight on normalized H in [0,0.999999] by maximizing the mean log score on earlier eligible forecasts for that series. Check the fixed contrasts after leaving each source out of final panels in turn and after excluding Polish records requiring spreadsheet date repairs.
+
+For question 2 average squared error across all ordered pairs of distinct current records in each district. Predict the second rate from H, L, the first rate alone, a 50% blend of H and the first rate, and a blend with weight in [0,1] minimizing mean squared error on earlier eligible pair panels for that method. Compare two pilot records with one on the same subset with at least three records. Also score H multiplied by the first record's mass divided by B, clipped at one. Compare with using the target's own mass and verify the identity relating this difference to twice the within-district sample covariance of the mass forecast and rate. Verify blend arithmetic by direct pair enumeration. Report gains over H in squared percentage points.
+
+Both questions default to weight one half with no earlier panel. Break ties in favor of the lowest weight. Positive gains favor the named alternative. Look first for agreement in the last eligible Polish KIEL and BARW years and report the smaller KROJ series too. Distinct records need not represent independent lots. Do not count pairs, years or seeds as independent replications. Label follow-up analyses prompted by the results exploratory. No archive observes mutation origins.
