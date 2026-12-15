@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Maldonado, Ricardo",
+          "given_name": "Ricardo",
+          "family_name": "Maldonado",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-3937-6527",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "resource_type": {
+      "id": "publication-report"
+    },
+    "publisher": "Zenodo",
+    "title": "Mutation by Natural Dominance — Does matching seed origin still help in a different field block?",
+    "version": "0.21.0",
+    "publication_date": "2026-12-15",
+    "subjects": [
+      {
+        "subject": "forecast evaluation"
+      },
+      {
+        "subject": "measurement precision"
+      },
+      {
+        "subject": "common gardens"
+      },
+      {
+        "subject": "European beech"
+      },
+      {
+        "subject": "provenance trials"
+      },
+      {
+        "subject": "wheat"
+      },
+      {
+        "subject": "soybean"
+      },
+      {
+        "subject": "field blocks"
+      }
+    ],
+    "description": "<p>Can an apparent advantage of a seed origin carry across field blocks? This report tests a prediction from version 0.20.0 against three separate archives. It records the plan before outcome extraction and the decisions before the main scoring pass. All results use retrospective data.</p>\n<p>In 18 BeechCOSTe52 trials, each measurement averaged three recorded heights. One measurement from the target seed origin beat the mean of two other origins in 17 trials within a block and seven when predicting another block. The choice made from earlier data picked the better option in 16 trials within the test block. Its mean standardized squared error was 2.17% higher than always matching. The mathematical notes show when averaging more records from one block cannot compensate for weak agreement between blocks.</p>\n<p>At equal input counts, weights learned from earlier years reduced error against equal weighting by 11.97% in California wheat and 4.46% in French soybean. An exploratory fixed weight of 75% on the matching entry did slightly better than separate weights in wheat and in the main within-block beech comparison. The results provide limited evidence for fitting separate weights to individual settings.</p>\n<p>The study credits Robson, Benito Garzón and the BeechCOSTe52 team, George and Lundy, and Baschenis and colleagues. It includes derived tables, equations, code, a figure and reproducibility checks. Repeated observations and shared plots limit inference. The comparisons do not establish mutation origins, genetic dominance or causal mechanisms. AI assisted with review, calculations, programming, checks and drafting. This report has not undergone independent peer review.</p>",
+    "additional_descriptions": [
+      {
+        "type": {
+          "id": "other"
+        },
+        "description": "Version 0.21.0 adds a report and methods supplement and its SHA-256 checksum to 42 files inherited from version 0.20.0 (doi:10.5281/zenodo.25215980). The series DOI is 10.5281/zenodo.23068055. Original code is licensed under MIT and original documentation under CC BY 4.0. Source data retain their original terms. The science commit is https://github.com/maldonado-research/TMD/tree/53c670e2ac2e3be0d38a4b126e3823304e23f8b4."
+      }
+    ]
+  }
+}
