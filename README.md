@@ -2,7 +2,7 @@
 
 [Readable project overview](https://maldonado-research.github.io/projects/tmd/) · [All research projects](https://maldonado-research.github.io/)
 
-**Latest field study · 0.21.0**  [Does matching seed origin still help in a different field block?](research/precision_test/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25217994) · [Code, data and verification](research/precision_release_0_21_0/README.md)
+**Latest field study · 0.22.0**  [Does picking the winner more often mean smaller losses?](research/transfer_test/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25221538) · [Code, data and verification](research/transfer_release_0_22_0/README.md)
 
 [Published research report 0.1.0](https://zenodo.org/records/23068056) — source corrections, secondary analysis and prospective timing diagnostic (30 September 2026).
 
@@ -21,7 +21,11 @@ The original peach leaf contains two alternate reads at the disputed marker. In 
 
 An earlier analysis finds the exact three-to-one threshold at which the M101 prediction switches. It also quantifies cellular mixtures in peach leaves and tests how adding 135 grapevines changes marker relationships. [Research report and source data](research/leaf_models/README.md)
 
-## Current report and methods supplement — 0.21.0
+## Current report and methods supplement — 0.22.0
+
+In Iowa oat trials, spreading three records per variety across three sites reduced the mean gap to first place by 15.5% using the same season and increased it by 10.7% using the previous season. Exact winner rates moved in the opposite direction in both comparisons. In Swiss wheat, the mean advantage of spreading records reversed when 2017 was omitted. These are retrospective forecast comparisons. They establish no mutation mechanism. [Zenodo 0.22.0](https://doi.org/10.5281/zenodo.25221538) · [Release and verification](research/transfer_release_0_22_0/README.md)
+
+## Earlier report and methods supplement — 0.21.0
 
 In 18 European beech trials, one measurement from the same seed origin beat the average of two other origins in 17 trials within a field block and seven across blocks. Each measurement averaged three records. The rule chosen from earlier data failed to improve on always matching. Later wheat and soybean trials also tested how much weight to give a matching variety. [Zenodo 0.21.0](https://doi.org/10.5281/zenodo.25217994) · [Release and verification](research/precision_release_0_21_0/README.md)
 

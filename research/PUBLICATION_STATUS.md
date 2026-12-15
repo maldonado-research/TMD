@@ -1,6 +1,10 @@
 # TMD publication status
 
-The current report and methods version is **0.21.0**, published 15 December 2026 UTC in concept family 23068055. In 18 European beech trials, one measurement from the same seed origin beat the average of two other origins in 17 trials within a field block and seven across blocks. Each measurement averaged three records. The rule chosen from earlier data failed to improve on always matching. Later wheat and soybean trials also tested how much weight to give a matching variety. All 44 public files were verified. [Zenodo 0.21.0](https://doi.org/10.5281/zenodo.25217994) · [Release and verification](precision_release_0_21_0/README.md)
+The current report and methods version is **0.22.0**, published 15 December 2026 UTC in concept family 23068055. In Iowa oat trials, spreading three records per variety across three sites reduced the mean gap to first place by 15.5% using the same season and increased it by 10.7% using the previous season. Exact winner rates moved in the opposite direction in both comparisons. In Swiss wheat, the mean advantage of spreading records reversed when 2017 was omitted. These are retrospective forecast comparisons. They establish no mutation mechanism. All 46 public files were verified. [Zenodo 0.22.0](https://doi.org/10.5281/zenodo.25221538) · [Release and verification](transfer_release_0_22_0/README.md)
+
+## Earlier report and methods 0.21.0 checkpoint
+
+Version **0.21.0** was published 15 December 2026 UTC in concept family 23068055. In 18 European beech trials, one measurement from the same seed origin beat the average of two other origins in 17 trials within a field block and seven across blocks. Each measurement averaged three records. The rule chosen from earlier data failed to improve on always matching. Later wheat and soybean trials also tested how much weight to give a matching variety. All 44 public files were verified. [Zenodo 0.21.0](https://doi.org/10.5281/zenodo.25217994) · [Release and verification](precision_release_0_21_0/README.md)
 
 ## Earlier report and methods 0.20.0 checkpoint
 
