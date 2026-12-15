@@ -1,0 +1,9 @@
+# Decisions recorded before the main scoring pass
+
+The [original plan](https://github.com/maldonado-research/TMD/blob/b3430c05fc4226da07ad1e5e3a1cf5d8e59ecdba/research/precision_test/DESIGN.md) preceded outcome extraction. The extractor has now processed the raw files, used availability to construct rosters and set aside test summaries. The prediction program reads only the two reference tables and availability. A parallel check of the raw files is underway. Its coverage counts have been shared, its results have not. This is a retrospective computation on public archives without a blinded data custodian.
+
+At three records per measurement the rule selects one match for 17 trials and two outsiders for BU2025 alone. Thus any strict improvement over always matching at the primary size must come from BU2025. At one record it selects nine of each and at four or more it always matches. For both crops, the choice always selects a match. The numerical weights still vary by setting. We keep the original tests even where an advantage over a fixed rule is impossible.
+
+A further check follows from the transfer prediction. Let C be the outside loss minus matched loss across blocks, and let the mean squared distance of two outside inputs be P(r) = A + B/r. Then the forecast using one match wins when 4C > A + B/r. Since C is a difference of two risks with the same marginal measurement noise, it is constant in r. We expect at least one trial with positive C where 4C ≤ A. In such a trial no feasible amount of averaging in the input block can make one match win over the outside pair. Report the count, the finite range, and any cases with C ≤ 0 separately. The bound is a mathematical diagnostic on the test records.
+
+The wheat [download](https://zenodo.org/records/4976503) carries the [Dryad DOI](https://doi.org/10.5061/dryad.bf8rt6b). See [source notes](SOURCES.md) for the corrected citation. No other change to the plan.
