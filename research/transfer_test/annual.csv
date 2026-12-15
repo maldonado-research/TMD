@@ -1,0 +1,17 @@
+trait,year,phase,sites,saving,wins,ties,raw_agree,center_agree
+protein,2016,planned,5,0.18,4,0,1,1
+protein,2017,extra,5,0.18,4,0,1,1
+protein,2018,planned,5,0.0,0,5,0,0
+protein,2019,planned,5,0.28833333333333333,4,0,1,1
+protein,2020,planned,5,-0.006666666666666667,3,1,0,0
+protein,2021,planned,5,0.405,5,0,1,1
+protein,2022,extra,5,-0.013333333333333334,1,1,0,0
+protein,2023,planned,5,0.3225,5,0,1,1
+yield,2016,planned,5,0.18703703703703703,3,0,1,1
+yield,2017,planned,5,4.97,5,0,1,1
+yield,2018,planned,5,-1.2068518518518518,2,0,0,0
+yield,2019,planned,5,0.4558333333333333,4,0,1,1
+yield,2020,planned,5,0.0,0,5,0,0
+yield,2021,extra,4,2.8595486111111112,3,0,1,1
+yield,2022,extra,5,-0.23296296296296296,3,0,0,1
+yield,2023,planned,5,0.18888888888888888,3,0,1,1

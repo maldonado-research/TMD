@@ -52,3 +52,13 @@ Use the linked filenames when downloading. SHA-256 values identify the complete 
 | [IBLA_SOGE_SH_zenodo_2025_04_30.sqlite](https://zenodo.org/api/records/15297404/files/IBLA_SOGE_SH_zenodo_2025_04_30.sqlite/content) | `cc3ef831cf09a27dae027c106d82dcae8d06891644d3cc6412aa894025287611` |
 | [crop_reference.csv](https://raw.githubusercontent.com/maldonado-research/TMD/53c670e2ac2e3be0d38a4b126e3823304e23f8b4/research/precision_test/data/crop_reference.csv) | `f48dec9ea50e81bc91057188161847548ceaab72b9f76a2659f4af93ba0d9f75` |
 | [George_et_al_2019.csv](https://zenodo.org/api/records/4976503/files/George_et_al_2019.csv/content) | `d1ea0cfe9ef60b00eb874570c9a579a90eaee544cdfaa13fc15820afc3153d70` |
+
+## Iowa · Follow-up on oats
+
+Jode W. Edwards provided the Iowa State oat data in the agridat package. See [Edwards and Jannink (2006)](https://doi.org/10.2135/cropsci2005.0164), the [dataset documentation](https://raw.githubusercontent.com/kwstat/agridat/b29a5fa74ae44b96bca7388e4652084251728eda/man/edwards.oats.Rd), [pinned table](https://raw.githubusercontent.com/kwstat/agridat/b29a5fa74ae44b96bca7388e4652084251728eda/data/edwards.oats.txt) and [follow-up plan and SHA-256](IOWA.md).
+
+The package carries an [MIT license](AGRIDAT_LICENSE.md). We make no separate license claim for the underlying trial observations. We include derived probabilities and differences from the observed leader, using an entry index local to each panel. The original Iowa table is external. Its documentation does not specify a unit for yield. The source already excludes five low-yielding entries. One repeated label in 2000 produced ambiguous block keys at all five sites. The one-record rule excludes these keys. Use of the same label in adjacent years assumes a consistent identifier. Enrollment, eligibility and filtering may all limit transfer to other samples.
+
+## Data quality check after scoring
+
+The three Swiss repetition vectors at L4 in 2016 are identical across all 14 complete variety codes. All seven codes retained in our main analysis share this pattern. In the source table L14 and L16 in 1999 and L8 in 2013 also have this property. None of those three earlier panels enters the training or scoring sets. The source gives no explanation for the equality. We retain the recorded values in the primary test and [also omit the affected target panel](repetition_check.csv). The numbered repetitions alone cannot establish that a record provides independent information.
