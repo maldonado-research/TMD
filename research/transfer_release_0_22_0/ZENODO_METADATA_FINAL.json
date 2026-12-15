@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Maldonado, Ricardo",
+          "given_name": "Ricardo",
+          "family_name": "Maldonado",
+          "identifiers": [
+            {
+              "identifier": "0009-0009-3937-6527",
+              "scheme": "orcid"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Independent Researcher"
+          }
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "resource_type": {
+      "id": "publication-report"
+    },
+    "publisher": "Zenodo",
+    "title": "Mutation by Natural Dominance — Does picking the winner more often mean smaller losses?",
+    "version": "0.22.0",
+    "publication_date": "2026-12-15",
+    "subjects": [
+      {
+        "subject": "forecast evaluation"
+      },
+      {
+        "subject": "first-order stochastic dominance"
+      },
+      {
+        "subject": "field trials"
+      },
+      {
+        "subject": "prediction across seasons"
+      },
+      {
+        "subject": "empirical loss distributions"
+      }
+    ],
+    "description": "<p>In Iowa oat trials, spreading three records per variety across three sites reduced the mean gap to first place by 15.5% using the same season and increased it by 10.7% using the previous season. Exact winner rates moved in the opposite direction in both comparisons. In Swiss wheat, the mean advantage of spreading records reversed when 2017 was omitted. These are retrospective forecast comparisons. They establish no mutation mechanism.</p>\n<p>The main Swiss comparison reserved 30 wheat site-years and compared the same number of records per variety. A weight estimated from earlier data narrowly beat a fixed 75% rule in the planned Swiss analysis and lost to it in all three Luxembourg crops. A separate Iowa follow-up compared the same 11 target site-years with current and previous season inputs.</p>\n<p>The supplement includes the plans, forecasts frozen before scoring, results, source credits, sensitivity checks and replay code. An exploratory analysis compares exact wins and near misses at every observed margin. The Swiss ordering breaks when 2017 is omitted and both Iowa curves cross. Recurring sites and entries limit inference.</p>\n<p>AI assisted with data review, calculations, programming, checks and drafting. This report has not undergone independent peer review.</p>",
+    "additional_descriptions": [
+      {
+        "type": {
+          "id": "other"
+        },
+        "description": "Version 0.22.0 adds a report and methods supplement and its SHA-256 checksum to 44 files inherited from version 0.21.0 (doi:10.5281/zenodo.25217994). The series DOI is 10.5281/zenodo.23068055. Original code is licensed under MIT and original documentation under CC BY 4.0. Source data retain their original terms. The study commit is https://github.com/maldonado-research/TMD/tree/8ba5851266d7eb4cb1ae516774955162ddabc3d1."
+      }
+    ]
+  }
+}

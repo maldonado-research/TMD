@@ -1,6 +1,8 @@
 # TMD recovery-transport research follow-up
 
-**Current archive.** [Does matching seed origin still help in a different field block?](precision_test/README.md) is published as version 0.21.0. [Zenodo 0.21.0](https://doi.org/10.5281/zenodo.25217994) · [Release and verification](precision_release_0_21_0/README.md)
+**Current archive.** [Does picking the winner more often mean smaller losses?](transfer_test/README.md) is published as version 0.22.0. [Zenodo 0.22.0](https://doi.org/10.5281/zenodo.25221538) · [Release and verification](transfer_release_0_22_0/README.md)
+
+[Does matching seed origin still help in a different field block?](precision_test/README.md) is published as version 0.21.0. [Zenodo 0.21.0](https://doi.org/10.5281/zenodo.25217994) · [Release and verification](precision_release_0_21_0/README.md)
 
 [When does a local seed record improve a forecast?](year_forecasts/README.md) is published as version 0.20.0. [Zenodo 0.20.0](https://doi.org/10.5281/zenodo.25215980) · [Release and verification](year_release_0_20_0/README.md)
 
