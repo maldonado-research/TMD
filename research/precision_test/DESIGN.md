@@ -16,7 +16,7 @@ With the same budget, compare two matches, two outsiders, and one of each with m
 
 ## Separate test in crop trials
 
-Use [California wheat](https://doi.org/10.5281/zenodo.4976503) by LOCATION and [French soybean](https://doi.org/10.5281/zenodo.16615108) by treatment. Each comparison is one year at one location or treatment. Use finite nonnegative YIELD or yield_biomass. Identify sources by Entry_Number or fk_variety_id. Require one recorded value per block 1, 2 and 3 per retained source, ignoring other blocks. Exclude duplicate source-block keys and retain panels with at least five complete sources. Use all eligible years through 2015 to predict **each** eligible later year in the same setting. Require two or more reference years. Rosters may change. We learn a weight for the source label, not a yield for a specific entry.
+Use [California wheat](https://doi.org/10.5061/dryad.bf8rt6b) by LOCATION and [French soybean](https://doi.org/10.5281/zenodo.16615108) by treatment. Each comparison is one year at one location or treatment. Use finite nonnegative YIELD or yield_biomass. Identify sources by Entry_Number or fk_variety_id. Require one recorded value per block 1, 2 and 3 per retained source, ignoring other blocks. Exclude duplicate source-block keys and retain panels with at least five complete sources. Use all eligible years through 2015 to predict **each** eligible later year in the same setting. Require two or more reference years. Rosters may change. We learn a weight for the source label, not a yield for a specific entry.
 
 Predict one plot from another block. Average over the six directions equally. In each direction compare a matching entry, two distinct outside entries from the input block averaged, and a blend of a match and an outsider from the input block. Let C be single-outside loss minus matched loss and P the mean squared distance between different input entries. In each reference year average C and P across directions before taking C/P. Average these ratios equally over years, skipping undefined ratios. Freeze that mean h. If no year contributes, use h=0. Predict that a match beats the outside pair if h>1/4. Give the match weight (1+h)/2 clipped to [0,1] in the blend.
 
@@ -25,3 +25,5 @@ We predict that this blend beats a 50:50 blend in each crop, averaged over later
 ## Audit
 
 Keep frozen predictions separable from scores. Check formulas by enumeration, publish sources, inclusion counts, full comparison tables, repeatable code, limitations and deviations. Further comparisons after outcome access will be labeled exploratory. No inference here about mutation origins, genetic dominance, or heritable causes.
+
+*Editorial note after scoring.* This copy fixes only the wheat citation. The [original plan](https://github.com/maldonado-research/TMD/blob/b3430c05fc4226da07ad1e5e3a1cf5d8e59ecdba/research/precision_test/DESIGN.md) retains the original locator. See [sources](SOURCES.md).
