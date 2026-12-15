@@ -1,6 +1,8 @@
 # TMD recovery-transport research follow-up
 
-**Current archive.** [When does a local seed record improve a forecast?](year_forecasts/README.md) is published as version 0.20.0. [Zenodo 0.20.0](https://doi.org/10.5281/zenodo.25215980) · [Release and verification](year_release_0_20_0/README.md)
+**Current archive.** [Does matching seed origin still help in a different field block?](precision_test/README.md) is published as version 0.21.0. [Zenodo 0.21.0](https://doi.org/10.5281/zenodo.25217994) · [Release and verification](precision_release_0_21_0/README.md)
+
+[When does a local seed record improve a forecast?](year_forecasts/README.md) is published as version 0.20.0. [Zenodo 0.20.0](https://doi.org/10.5281/zenodo.25215980) · [Release and verification](year_release_0_20_0/README.md)
 
 [Does seedling emergence follow the population or the harvest?](harvest_forecasts/README.md) is published as version 0.19.0. [Zenodo 0.19.0](https://doi.org/10.5281/zenodo.25163958) · [Release and verification](harvest_release_0_19_0/README.md)
 

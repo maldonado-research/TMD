@@ -1,6 +1,10 @@
 # TMD publication status
 
-The current report and methods version is **0.20.0**, published 14 December 2026 Pacific in concept family 23068055. In Polish beech, one local record predicted another more accurately than one random outside record in 11 of 12 comparisons. Two outside records averaged together beat one local record in all 12. The report shows how the comparison changes when both forecasts use the same number of records and examines seven harvests of a coastal dune plant. All 42 public files were verified. [Zenodo 0.20.0](https://doi.org/10.5281/zenodo.25215980) · [Release and verification](year_release_0_20_0/README.md)
+The current report and methods version is **0.21.0**, published 15 December 2026 UTC in concept family 23068055. In 18 European beech trials, one measurement from the same seed origin beat the average of two other origins in 17 trials within a field block and seven across blocks. Each measurement averaged three records. The rule chosen from earlier data failed to improve on always matching. Later wheat and soybean trials also tested how much weight to give a matching variety. All 44 public files were verified. [Zenodo 0.21.0](https://doi.org/10.5281/zenodo.25217994) · [Release and verification](precision_release_0_21_0/README.md)
+
+## Earlier report and methods 0.20.0 checkpoint
+
+Version **0.20.0** was published 14 December 2026 Pacific in concept family 23068055. In Polish beech, one local record predicted another more accurately than one random outside record in 11 of 12 comparisons. Two outside records averaged together beat one local record in all 12. The report shows how the comparison changes when both forecasts use the same number of records and examines seven harvests of a coastal dune plant. All 42 public files were verified. [Zenodo 0.20.0](https://doi.org/10.5281/zenodo.25215980) · [Release and verification](year_release_0_20_0/README.md)
 
 ## Earlier report and methods 0.19.0 checkpoint
 
